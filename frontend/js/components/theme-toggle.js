@@ -78,21 +78,21 @@ class ThemeToggle extends HTMLElement {
           height: var(--h);
           padding: 0;
           overflow: visible;
-          border: 3px solid #171717;
+          border: var(--toggle-border, 3px solid #171717);
           border-radius: 8px;
-          background: #91b9ff;
-          box-shadow: 4px 4px 0 #171717;
+          background: var(--toggle-surface, #91b9ff);
+          box-shadow: var(--toggle-shadow, 4px 4px 0 #171717);
           cursor: pointer;
           transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
           -webkit-tap-highlight-color: transparent;
         }
 
         .switch.dark {
-          background: #26324b;
+          background: var(--toggle-surface-dark, #26324b);
         }
 
         .switch:hover {
-          box-shadow: 5px 5px 0 #171717;
+          box-shadow: var(--toggle-shadow-hover, 5px 5px 0 #171717);
           transform: translate(-1px, -1px);
         }
 
@@ -137,17 +137,17 @@ class ThemeToggle extends HTMLElement {
           width: var(--knob);
           height: var(--knob);
           place-items: center;
-          border: 2px solid #171717;
+          border: var(--toggle-knob-border, 2px solid #171717);
           border-radius: 6px;
-          background: #f5e642;
-          color: #171717;
+          background: var(--toggle-knob-surface, #f5e642);
+          color: var(--toggle-knob-ink, #171717);
           transform: translateY(-50%);
           transition: transform .28s cubic-bezier(.2, .8, .2, 1), background-color .2s ease, color .2s ease;
         }
 
         .switch.dark .knob {
-          background: #e7d8ff;
-          color: #26324b;
+          background: var(--toggle-knob-surface-dark, #e7d8ff);
+          color: var(--toggle-knob-ink-dark, #26324b);
           transform: translateX(calc(var(--tx) - 4px)) translateY(-50%);
         }
 

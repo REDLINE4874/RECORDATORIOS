@@ -2,6 +2,13 @@
 
 :root {
   color-scheme: light;
+}
+
+:root:has(body.dark-mode) {
+  color-scheme: dark;
+}
+
+:root {
   --nb-black: #000000;
   --nb-white: #ffffff;
   --nb-cream: #fdf7e7;
@@ -48,12 +55,32 @@
 
 body.dark-mode {
   color-scheme: dark;
-  --bg: #1b1922;
-  --surface: #282533;
-  --surface-soft: #211e2a;
+  --dark-gray: #292929;
+  --graphite: #3a3a3a;
+  --graphite-raised: #474747;
+  --dark-border: #626262;
+  --dark-accent: #f9dc1e;
+  --table-surface: #333333;
+  --toggle-border: 0;
+  --toggle-knob-border: 0;
+  --toggle-surface: var(--graphite);
+  --toggle-surface-dark: var(--graphite);
+  --toggle-knob-surface: var(--dark-accent);
+  --toggle-knob-surface-dark: var(--dark-accent);
+  --toggle-knob-ink: var(--dark-gray);
+  --toggle-knob-ink-dark: var(--dark-gray);
+  --toggle-shadow: 4px 4px 0 var(--dark-gray);
+  --toggle-shadow-hover: 5px 5px 0 var(--dark-gray);
+  --bg: var(--dark-gray);
+  --surface: var(--graphite);
+  --surface-soft: #333333;
   --ink: var(--nb-white);
-  --muted: #ece8f6;
-  --line: var(--nb-black);
+  --muted: #d0d0d0;
+  --line: var(--dark-border);
+  --nb-cream: var(--dark-gray);
+  --nb-lilac: var(--graphite-raised);
+  --nb-lime: var(--dark-accent);
+  --nb-amber: var(--dark-accent);
 }
 
 body {
@@ -766,4 +793,215 @@ body.dark-mode .site-auth-link {
     font-family: var(--font-mono);
     font-weight: 700;
   }
+}
+
+body.dark-mode .navbar,
+body.dark-mode .filter-bar,
+body.dark-mode .table-shell,
+body.dark-mode .folio-dialog,
+body.dark-mode .custom-select__options,
+body.dark-mode .site-auth-card,
+body.dark-mode .drill-box {
+  background: var(--graphite);
+  color: var(--ink);
+  border: 0;
+  box-shadow: 5px 5px 0 var(--dark-gray);
+}
+
+body.dark-mode .navbar {
+  box-shadow: 0 5px 0 var(--dark-gray);
+}
+
+body.dark-mode .panel {
+  border: 0;
+  box-shadow: 5px 5px 0 var(--dark-gray);
+}
+
+body.dark-mode .panel-title,
+body.dark-mode .tab-btn:not(.active),
+body.dark-mode .status-dot,
+body.dark-mode .theme-toggle,
+body.dark-mode .btn-refresh,
+body.dark-mode .auth-button,
+body.dark-mode .tracking-update-button,
+body.dark-mode .folio-dialog__actions > button,
+body.dark-mode .client-actions-trigger,
+body.dark-mode .client-actions-options button,
+body.dark-mode .drill-header,
+body.dark-mode .custom-select__trigger,
+body.dark-mode .client-search-input,
+body.dark-mode .folio-dialog__field input,
+body.dark-mode .site-auth-form input,
+body.dark-mode .chip:not(.selected),
+body.dark-mode select.status-select {
+  background: var(--graphite);
+  color: var(--ink);
+  border: 0;
+  box-shadow: 3px 3px 0 var(--dark-gray);
+}
+
+body.dark-mode .panel::after,
+body.dark-mode .navbar h1::before,
+body.dark-mode .panel-title::before,
+body.dark-mode .status-dot span.dot,
+body.dark-mode .site-auth-logo,
+body.dark-mode .site-auth-card::after {
+  background: var(--dark-accent);
+  border: 0;
+  box-shadow: 3px 3px 0 var(--dark-gray);
+}
+
+body.dark-mode .tab-btn.active,
+body.dark-mode .chip.selected,
+body.dark-mode .custom-select__option:hover,
+body.dark-mode .custom-select__option.selected,
+body.dark-mode .wa-btn,
+body.dark-mode .site-auth-submit {
+  background: var(--dark-accent);
+  color: var(--dark-gray);
+  border: 0;
+  box-shadow: 3px 3px 0 var(--dark-gray);
+}
+
+body.dark-mode .chip.selected {
+  background: var(--dark-accent) !important;
+  color: var(--dark-gray) !important;
+  border: 0 !important;
+}
+
+body.dark-mode .tab-btn:hover:not(:disabled),
+body.dark-mode .btn-refresh:hover:not(:disabled),
+body.dark-mode .tracking-update-button:hover:not(:disabled),
+body.dark-mode .folio-dialog__actions > button:hover:not(:disabled),
+body.dark-mode .client-actions-trigger:hover:not(:disabled),
+body.dark-mode .client-actions-options button:hover:not(:disabled),
+body.dark-mode .drill-header:hover:not(:disabled),
+body.dark-mode .custom-select__trigger:hover:not(:disabled),
+body.dark-mode .theme-toggle:hover {
+  background: var(--dark-accent);
+  color: var(--dark-gray);
+  border: 0;
+  box-shadow: 1px 1px 0 var(--dark-gray);
+}
+
+body.dark-mode .custom-select__option {
+  color: var(--ink);
+}
+
+body.dark-mode .custom-select__option:hover,
+body.dark-mode .custom-select__option.selected {
+  border: 0;
+}
+
+body.dark-mode .filter-bar {
+  background: var(--surface-soft);
+}
+
+body.dark-mode .table-shell {
+  background: var(--table-surface);
+  box-shadow: 5px 5px 0 var(--dark-gray);
+}
+
+body.dark-mode .table-scroll {
+  scrollbar-color: var(--dark-accent) var(--graphite);
+}
+
+body.dark-mode table.grid {
+  background: var(--table-surface);
+  border-spacing: 0 6px;
+}
+
+body.dark-mode table.grid td {
+  background: var(--table-surface);
+}
+
+body.dark-mode .empty-row td {
+  background: var(--table-surface) !important;
+}
+
+body.dark-mode table.grid th,
+body.dark-mode .table-scroll table.grid th,
+body.dark-mode table.grid td {
+  border: 0;
+}
+
+body.dark-mode table.grid tbody tr:hover td {
+  background: var(--graphite-raised);
+}
+
+body.dark-mode .drill-header,
+body.dark-mode .drill-value {
+  color: var(--ink);
+}
+
+body.dark-mode .toast,
+body.dark-mode .table-scroll-hint {
+  background: var(--graphite-raised);
+  color: var(--ink);
+}
+
+body.dark-mode .tracking-pending,
+body.dark-mode .badge.st-0 {
+  background: var(--graphite-raised) !important;
+  color: var(--ink) !important;
+  border: 0 !important;
+  box-shadow: 2px 2px 0 var(--dark-gray);
+}
+
+body.dark-mode .tracking-opened,
+body.dark-mode .tracking-sent,
+body.dark-mode .badge.st-1,
+body.dark-mode .badge.st-2 {
+  background: var(--dark-accent) !important;
+  color: var(--dark-gray) !important;
+  border: 0 !important;
+  box-shadow: 2px 2px 0 var(--dark-gray);
+}
+
+body.dark-mode .site-auth-screen {
+  background: var(--dark-gray) !important;
+  color: var(--ink);
+}
+
+body.dark-mode .site-auth-logo {
+  filter: none;
+  background: var(--dark-accent);
+}
+
+body.dark-mode .site-auth-form input {
+  background: var(--table-surface);
+}
+
+body.dark-mode .site-auth-card h1,
+body.dark-mode .site-auth-card p,
+body.dark-mode .site-auth-form label {
+  color: var(--ink) !important;
+}
+
+body.dark-mode .site-auth-link {
+  color: var(--dark-accent) !important;
+}
+
+body.dark-mode .config-banner {
+  border: 0;
+  box-shadow: 5px 5px 0 var(--dark-gray);
+}
+
+body.dark-mode .table-scroll-hint {
+  border: 0;
+}
+
+body.dark-mode .client-search-input::placeholder,
+body.dark-mode .folio-dialog__field input::placeholder,
+body.dark-mode .site-auth-form input::placeholder {
+  color: var(--muted);
+}
+
+body.dark-mode select.status-select option {
+  background: var(--graphite);
+  color: var(--ink);
+}
+
+body.dark-mode :where(button, a, input, select):focus-visible {
+  outline-color: var(--dark-accent);
 }
