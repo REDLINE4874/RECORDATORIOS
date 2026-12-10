@@ -129,7 +129,7 @@ body.dark-mode table.grid th {
 
 table.grid td {
   padding: 8px 10px;
-  font-size: 12px;
+  font-size: 14px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
   color: var(--ink);
   text-align: center;

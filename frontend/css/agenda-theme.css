@@ -135,7 +135,7 @@ body.dark-mode *::selection {
 }
 
 main {
-  width: min(100% - 36px, 1440px);
+  width: min(100% - 36px, 1700px);
   max-width: none;
   padding: 36px 0 64px;
 }
