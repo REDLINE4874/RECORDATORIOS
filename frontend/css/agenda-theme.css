@@ -368,6 +368,17 @@ body.dark-mode .panel-sub {
   cursor: pointer;
 }
 
+.client-actions-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.client-actions-options button {
+  width: 100%;
+  text-align: left;
+}
+
 .drill-header,
 .custom-select__trigger {
   min-height: 42px;
@@ -508,9 +519,7 @@ body.dark-mode .filter-label {
 .table-shell,
 body.dark-mode .table-shell {
   border: 3.5px solid var(--nb-black);
-  border-radius: var(--nb-radius-card);
-  background: var(--surface);
-  box-shadow: var(--nb-shadow);
+  background: var(--surface); 
   overflow: hidden;
 }
 
